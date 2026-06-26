@@ -1,4 +1,3 @@
-import React from 'react'
 import "../src/index.css"
 import Home from '../pages/Home.jsx'
 

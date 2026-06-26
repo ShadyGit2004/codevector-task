@@ -26,7 +26,7 @@ module.exports.getProducts = async (req, res) => {
         },
       ];
     }
-   
+    
     const products = await Product.find(filter)
       .sort({ updatedAt: -1, _id: -1 })
       .limit(limit);
